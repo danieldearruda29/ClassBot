@@ -1,0 +1,18 @@
+header {
+  text-align: center;
+  margin: 20px;
+}
+
+header img {
+  height: 5rem;
+}
+
+h1 {
+  font-family: "Roboto Condensed", sans-serif;
+  color: rgb(164, 20, 20);
+}
+
+h3 {
+  font-family: "Roboto Condensed", sans-serif;
+  color: rgb(28, 79, 10);
+}
